@@ -30,6 +30,8 @@
 
 ---
 
+## <b><u>Saves</b></u>
+
 ### <b><u>This model has a UNIQUE save system in place!</u></b>
 
 This means, you are able to create save states of the customizations you make and load them at anytime!
@@ -50,6 +52,8 @@ The outfit saves come preloaded with 2 easy of access saves (These can be overwr
 This system was made and put in place by dor_. All credit and thanks goes to them!
 
 ---
+
+## <b><u>Dynamics</b></u>
 
 ### <b><u>Avatar Dynamics Features</u></b>
 
@@ -101,39 +105,34 @@ This system was made and put in place by dor_. All credit and thanks goes to the
 * Short/Long Pigtails
 
 
-## <b><u>Appearance Edits</u></b>
-
-### <b>Shader Edits</b>
-* Emission - Increase or decrease the models overall Emission amount.
-* Lighting Multiplier - Increase or decrease the models overall lighting amount.
-* Fallback Reflections - Enable this in maps without a reflection probe to maintain some of the models PBR reflection settings.
-* Outlines Toggle - Toggles the outlines effect on the body and face.
-* Audio Link Toggle - Disable Audiolink setup.
-
-### <b>Body Edits</b>
-* Breast Scale - Increases or Decreases Size.
-* Butt Scale - Increases or Decreases Size.
-* Skin-tone - Darkens the skin-tone.
-* Skin Shininess - Increase or decrease the shiny effect on the skin.
-* Alternate Body Styles - Tattooed skin, body-writing and blank skin.
-* Alternate Eye Texture
+### <b>Appearance Edits</b>
+* <b>Shader Edits</b>
+  * Emission - Increase or decrease the models overall Emission amount.
+  * Lighting Multiplier - Increase or decrease the models overall lighting amount.
+  * Fallback Reflections - Enable this in maps without a reflection probe to maintain some of the models PBR reflection settings.
+  * Outlines Toggle - Toggles the outlines effect on the body and face.
+  * Audio Link Toggle - Disable Audiolink setup.
+* <b>Body Edits</b>
+  * Breast Scale - Increases or Decreases Size.
+  * Butt Scale - Increases or Decreases Size.
+  * Skin-tone - Darkens the skin-tone.
+  * Skin Shininess - Increase or decrease the shiny effect on the skin.
+  * Alternate Body Styles - Tattooed skin, body-writing and blank skin.
+  * Alternate Eye Texture
 
 ---
 
-## <b><u>Color Edits</u></b>
+### <b><u>Color Edits</u></b>
 
 You can make nearly any color combination by modifying the Hue, Saturation and Lightness to your liking. Each material group has a main and secondary color that you can modify the HSL of.
 
 Hue modifies the overall color, lightness will make the shade of the area lighter or darker and saturation will add or subtract how much color is in the area.
 
-### <b>Hue</b>
+<b>Hue/Saturation/Lightness</b> are available for:
 * Hair
 * Hair Tips
 * Nails/Eyes/Metallic Parts/Tattoo Accents
 * Outfit 1/2/Lingerie
-
-### <b>Saturation/Lightness</b>
-* Same as all the hue sliders.
 
 ---
 
