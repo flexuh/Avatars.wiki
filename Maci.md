@@ -1,10 +1,10 @@
 # <b>Maci</b>
 
-<img src="Maci/maci_img1.png" alt="Image 1" width="300"/>
-<img src="Maci/img_2%20copy.png" alt="Image 2" width="300"/>
-<img src="Maci/img_5%20copy.png" alt="Image 3" width="300"/>
-<img src="Maci/img_4%20copy.png" alt="Image 4" width="300"/>
-<img src="Maci/img_3%20copy.png" alt="Image 5" width="300"/>
+<img src="https://raw.githubusercontent.com/flexuh/Avatars/main/Maci/maci_img1.png" alt="Image 1" width="300"/>
+<img src="https://raw.githubusercontent.com/flexuh/Avatars/main/Maci/img_2%20copy.png" alt="Image 2" width="300"/>
+<img src="https://raw.githubusercontent.com/flexuh/Avatars/main/Maci/img_5%20copy.png" alt="Image 3" width="300"/>
+<img src="https://raw.githubusercontent.com/flexuh/Avatars/main/Maci/img_4%20copy.png" alt="Image 4" width="300"/>
+<img src="https://raw.githubusercontent.com/flexuh/Avatars/main/Maci/img_3%20copy.png" alt="Image 5" width="300"/>
 
 ## <b><u>Basics</u></b>
 
