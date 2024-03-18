@@ -1,5 +1,3 @@
-# <b>Maci</b>
-
 <img src="https://raw.githubusercontent.com/flexuh/Avatars/main/Maci/maci_img1.png" alt="Image 1" width="300"/>
 <img src="https://raw.githubusercontent.com/flexuh/Avatars/main/Maci/img_2%20copy.png" alt="Image 2" width="300"/>
 <img src="https://raw.githubusercontent.com/flexuh/Avatars/main/Maci/img_5%20copy.png" alt="Image 3" width="300"/>
